@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TELE DATA - Géolocalisation de Véhicules par Satellite</title>
+    <meta
+      name="description"
+      content="TELE DATA, spécialiste de la géolocalisation de véhicules par satellite. Solutions GPS/GPRS professionnelles avec surveillance 24h/24 et récupération garantie en cas de vol."
+    />
+    <meta
+      name="keywords"
+      content="géolocalisation, GPS, GPRS, véhicule, satellite, surveillance, récupération, vol, tracker"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <i class="fas fa-satellite me-2"></i>
+          <span>TELE DATA</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">À Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-primary text-white ms-2 px-3"
+                href="dashboard.html"
+                >Tableau de Bord</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="hero-content">
+              <h1 class="hero-title animate-slide-up">
+                Protégez Vos Véhicules avec TELE DATA
+              </h1>
+              <p class="hero-subtitle animate-slide-up">
+                Solutions professionnelles de géolocalisation par satellite GPS
+                et GPRS. Surveillance 24h/24 et récupération garantie en cas de
+                vol.
+              </p>
+              <div class="d-flex flex-wrap gap-3 animate-slide-up">
+                <a href="services.html" class="btn btn-primary btn-lg">
+                  Découvrir nos Services
+                  <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+                <a href="contact.html" class="btn btn-outline-light btn-lg">
+                  Demander un Devis
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center">
+            <div class="position-relative">
+              <div class="map-container">
+                <div class="text-center">
+                  <i
+                    class="fas fa-satellite text-primary mb-3"
+                    style="font-size: 4rem"
+                  ></i>
+                  <p>Interface de géolocalisation en temps réel</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-item animate-slide-up">
+              <div class="text-primary mb-2">
+                <i class="fas fa-car" style="font-size: 1.5rem"></i>
+              </div>
+              <span class="stat-number">700+</span>
+              <div class="stat-label">Véhicules Surveillés</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-item animate-slide-up">
+              <div class="text-primary mb-2">
+                <i class="fas fa-shield-alt" style="font-size: 1.5rem"></i>
+              </div>
+              <span class="stat-number">98%</span>
+              <div class="stat-label">Taux de Récupération</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-item animate-slide-up">
+              <div class="text-primary mb-2">
+                <i class="fas fa-clock" style="font-size: 1.5rem"></i>
+              </div>
+              <span class="stat-number">24/7</span>
+              <div class="stat-label">Surveillance Continue</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="stat-item animate-slide-up">
+              <div class="text-primary mb-2">
+                <i class="fas fa-users" style="font-size: 1.5rem"></i>
+              </div>
+              <span class="stat-number">500+</span>
+              <div class="stat-label">Clients Satisfaits</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-8 mx-auto text-center">
+            <h2 class="display-5 fw-bold mb-3">Nos Services Professionnels</h2>
+            <p class="lead text-muted">
+              TELE DATA offre une gamme complète de solutions de géolocalisation
+              adaptées à tous types de véhicules et d'entreprises.
+            </p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card service-card animate-slide-up h-100">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mx-auto text-white">
+                  <i class="fas fa-satellite"></i>
+                </div>
+                <h5 class="card-title mb-3">Géolocalisation GPS</h5>
+                <p class="card-text text-muted">
+                  Suivi en temps réel de vos véhicules avec précision satellite
+                  GPS haute qualité.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card service-card animate-slide-up h-100">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mx-auto text-white">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <h5 class="card-title mb-3">Surveillance GPRS</h5>
+                <p class="card-text text-muted">
+                  Monitoring continu via réseau GPRS pour une sécurité optimale
+                  24h/24.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card service-card animate-slide-up h-100">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mx-auto text-white">
+                  <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h5 class="card-title mb-3">Récupération Véhicule</h5>
+                <p class="card-text text-muted">
+                  Service d'intervention rapide en cas de vol avec localisation
+                  précise.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card service-card animate-slide-up h-100">
+              <div class="card-body text-center p-4">
+                <div class="service-icon mx-auto text-white">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <h5 class="card-title mb-3">Installation & Maintenance</h5>
+                <p class="card-text text-muted">
+                  Installation professionnelle et maintenance régulière de vos
+                  équipements.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5">
+          <div class="col text-center">
+            <a href="services.html" class="btn btn-primary btn-lg">
+              Voir Tous nos Services
+              <i class="fas fa-arrow-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4">
+            <h2 class="display-6 fw-bold mb-4">Pourquoi Choisir TELE DATA ?</h2>
+            <div class="mb-4">
+              <div class="d-flex align-items-center mb-3">
+                <i
+                  class="fas fa-check-circle text-success me-3"
+                  style="font-size: 1.5rem"
+                ></i>
+                <div>
+                  <h5 class="mb-1">Technologie de Pointe</h5>
+                  <p class="text-muted mb-0">
+                    Équipements GPS/GPRS dernière génération
+                  </p>
+                </div>
+              </div>
+              <div class="d-flex align-items-center mb-3">
+                <i
+                  class="fas fa-check-circle text-success me-3"
+                  style="font-size: 1.5rem"
+                ></i>
+                <div>
+                  <h5 class="mb-1">Intervention Rapide</h5>
+                  <p class="text-muted mb-0">
+                    Équipe d'intervention disponible 24h/24
+                  </p>
+                </div>
+              </div>
+              <div class="d-flex align-items-center mb-3">
+                <i
+                  class="fas fa-check-circle text-success me-3"
+                  style="font-size: 1.5rem"
+                ></i>
+                <div>
+                  <h5 class="mb-1">Expertise Reconnue</h5>
+                  <p class="text-muted mb-0">
+                    Plus de 10 ans d'expérience dans le secteur
+                  </p>
+                </div>
+              </div>
+            </div>
+            <a href="about.html" class="btn btn-outline-primary">
+              En Savoir Plus
+            </a>
+          </div>
+          <div class="col-lg-6">
+            <div class="position-relative">
+              <img
+                src="https://images.pexels.com/photos/392018/pexels-photo-392018.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Technologie GPS"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-8 mx-auto text-center">
+            <h2 class="display-5 fw-bold mb-3">Témoignages Clients</h2>
+            <p class="lead text-muted">
+              Découvrez ce que nos clients disent de nos services.
+            </p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-6 mb-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <div class="d-flex mb-3">
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning"></i>
+                </div>
+                <p class="card-text mb-3 fst-italic">
+                  "Grâce à TELE DATA, nous avons récupéré notre vehicule volé en
+                  moins de 24 heures. Service exceptionnel!"
+                </p>
+                <div>
+                  <h6 class="mb-0">Konan Charles</h6>
+                  <small class="text-muted">Transport Express</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <div class="d-flex mb-3">
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning me-1"></i>
+                  <i class="fas fa-star text-warning"></i>
+                </div>
+                <p class="card-text mb-3 fst-italic">
+                  "La surveillance GPS nous permet d'optimiser nos tournées et
+                  de rassurer nos clients. Parfait!"
+                </p>
+                <div>
+                  <h6 class="mb-0">Yao David</h6>
+                  <small class="text-muted">Cadre de banque </small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h2 class="display-6 fw-bold mb-3">
+              Prêt à Sécuriser Vos Véhicules ?
+            </h2>
+            <p class="lead mb-0">
+              Contactez-nous dès aujourd'hui pour une consultation gratuite et
+              découvrez comment TELE DATA peut protéger vos biens.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="contact.html" class="btn btn-light btn-lg me-3">
+              Nous Contacter
+            </a>
+            <a href="dashboard.html" class="btn btn-outline-light btn-lg">
+              Voir la Démo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fas fa-satellite me-2" style="font-size: 2rem"></i>
+              <h5 class="mb-0">TELE DATA</h5>
+            </div>
+            <p class="mb-3">
+              Nous offrons des solutions de surveillance GPS/GPRS de haute
+              qualité pour protéger vos biens.
+            </p>
+            <div class="d-flex align-items-center mb-2">
+              <i class="fas fa-shield-alt me-2"></i>
+              <small>Service certifié 24h/24</small>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h5>Services</h5>
+            <a href="services.html" class="footer-link">Géolocalisation GPS</a>
+            <a href="services.html" class="footer-link">Surveillance GPRS</a>
+            <a href="services.html" class="footer-link"
+              >Récupération véhicule</a
+            >
+            <a href="services.html" class="footer-link">Maintenance</a>
+            <a href="dashboard.html" class="footer-link">Tableau de bord</a>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h5>Entreprise</h5>
+            <a href="about.html" class="footer-link">À propos</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+            <a href="#" class="footer-link">Carrières</a>
+            <a href="#" class="footer-link">Partenaires</a>
+            <a href="#" class="footer-link">Actualités</a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <h5>Contact</h5>
+            <div class="d-flex align-items-center mb-2">
+              <i class="fas fa-phone me-2"></i>
+              <span>+225 27 21 39 48 28</span>
+            </div>
+            <div class="d-flex align-items-center mb-2">
+              <i class="fas fa-envelope me-2"></i>
+              <span>contact@teledata.ci</span>
+            </div>
+            <div class="d-flex align-items-center mb-2">
+              <i class="fas fa-map-marker-alt me-2"></i>
+              <span>Grand-Bassam, Mockeyville </span>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <i class="fas fa-clock me-2"></i>
+              <span>Lun-Ven: 8h-18h | Urgences: 24h/24</span>
+            </div>
+          </div>
+        </div>
+
+        <hr style="border-color: #475569; margin: 2rem 0 1rem" />
+
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="mb-0">&copy; 2025 TELE DATA. Tous droits réservés.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <small>
+              <a href="#" class="footer-link me-3">Mentions légales</a>
+              <a href="#" class="footer-link me-3">Confidentialité</a>
+            </small>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
